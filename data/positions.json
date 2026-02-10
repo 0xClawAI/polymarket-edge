@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "wallet": "0xd25c72ac0928385610611c8148803dc717334d20",
+    "timestamp": "2026-02-03T21:11:13.063897",
+    "positions_count": 2,
+    "api_source": "data-api.polymarket.com"
+  },
+  "summary": {
+    "total_positions": 2,
+    "active_positions": 0,
+    "redeemable_positions": 2,
+    "total_initial_value": 1181897.0093,
+    "total_current_value": 2328676.2554,
+    "total_unrealized_pnl": 1146779.246,
+    "total_realized_pnl": 0
+  },
+  "positions": [
+    {
+      "title": "Will AC Milan win on 2026-02-03?",
+      "slug": "sea-bol-mil-2026-02-03-mil",
+      "outcome": "Yes",
+      "size": 2328676.2554,
+      "entry_price": 0.3975,
+      "current_price": 1,
+      "initial_value": 925723.3291,
+      "current_value": 2328676.2554,
+      "unrealized_pnl": 1402952.9262,
+      "percent_pnl": 151.552,
+      "realized_pnl": 0,
+      "redeemable": true,
+      "mergeable": false,
+      "end_date": "2026-02-03",
+      "condition_id": "0x726f3425b0a7c9856da3e33f2e65025fd8ec725f7ad15dd0ea352b105ace1bc6",
+      "asset": "63860773245604384515018943403648027003754523614261134504688683134543462834538",
+      "event_slug": "sea-bol-mil-2026-02-03",
+      "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Serie-A-Logo.png"
+    },
+    {
+      "title": "Will FC Lorient win on 2026-01-31?",
+      "slug": "fl1-lor-nan-2026-01-31-lor",
+      "outcome": "No",
+      "size": 518376.0742,
+      "entry_price": 0.4941,
+      "current_price": 0,
+      "initial_value": 256173.6802,
+      "current_value": 0,
+      "unrealized_pnl": -256173.6802,
+      "percent_pnl": -99.9999,
+      "realized_pnl": 0,
+      "redeemable": true,
+      "mergeable": false,
+      "end_date": "2026-01-31",
+      "condition_id": "0x5b3576bac7f40bc0fdd26d28641bbc370547f7794803b68da8716e0ef2cd5168",
+      "asset": "107375930473563476233725790116779819721817006970982894579435404965802393071409",
+      "event_slug": "fl1-lor-nan-2026-01-31",
+      "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-fl1.png"
+    }
+  ]
+}

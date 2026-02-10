@@ -1,0 +1,86 @@
+{
+  "name": "sigh",
+  "wallet": "0x6b3d278a0a62230364f55f1684ad24c1c12d76dd",
+  "twitter": null,
+  "altAccount": "cynical-reason",
+  "status": "inactive",
+  "tradingSince": "2022",
+  "currentValue": "$126",
+  "estimatedProfit": "$200K+",
+  
+  "profile": {
+    "background": "Specialist in geopolitics and conflict markets. Known for Russia/Ukraine market success. Has largely exited Polymarket with profits. Also operates cynical-reason account.",
+    "expertise": ["geopolitics", "conflict", "Russia-Ukraine", "political-outcomes"],
+    "degenLevel": "Soft",
+    "style": "Conservative - precise and patient"
+  },
+  
+  "strategyAnalysis": {
+    "primaryStrategy": "Deep Geopolitical Research",
+    "description": "Focused exclusively on geopolitical events with extensive research. Made money on Ukraine conflict predictions. Now inactive - suggests he recognized diminishing edge or took profits.",
+    
+    "entryTiming": {
+      "pattern": "Early positioning before events develop",
+      "speed": "Slow and deliberate",
+      "trigger": "Independent analysis diverging from market consensus",
+      "notes": "Gets in before news cycle catches up"
+    },
+    
+    "exitTiming": {
+      "pattern": "Exits at target or resolution",
+      "prematureExit": "Rarely - patient holder",
+      "notes": "Willing to wait months for geopolitical events"
+    },
+    
+    "positionSizing": {
+      "typical": "Conservative - smaller positions",
+      "maximum": "Moderate even on conviction",
+      "riskManagement": "Extremely disciplined - never over-leveraged"
+    },
+    
+    "marketSelection": {
+      "preferred": [
+        "Russia/Ukraine conflict outcomes",
+        "Geopolitical escalation/de-escalation",
+        "International political crises"
+      ],
+      "avoided": "Sports, crypto, mention markets",
+      "criteria": "Deep domain expertise in geopolitics only"
+    }
+  },
+  
+  "keyInsights": [
+    "Extreme specialization in one domain beats diversification",
+    "Knowing when to exit the game entirely is a strategy",
+    "Conservative position sizing protects during uncertainty",
+    "Patience is a massive edge in geopolitical markets"
+  ],
+  
+  "inactivityAnalysis": {
+    "currentValue": "$126 (withdrawn profits)",
+    "possibleReasons": [
+      "Ukraine situation stabilized - less edge",
+      "Took profits and moved on",
+      "Markets became more efficient in his specialty",
+      "Opportunity cost - better edges elsewhere"
+    ],
+    "lesson": "Exit when your edge disappears"
+  },
+  
+  "notableTrades": [
+    {
+      "market": "Russia/Ukraine markets",
+      "result": "Major wins",
+      "notes": "Known for Ukraine conflict predictions"
+    }
+  ],
+  
+  "lessonsForUs": [
+    "Deep specialization beats surface-level diversification",
+    "When to exit is as important as when to enter",
+    "Conservative sizing + high conviction = sustainable profits",
+    "Running multiple accounts (sigh + cynical-reason) may be for testing strategies"
+  ],
+  
+  "lastUpdated": "2026-02-03"
+}

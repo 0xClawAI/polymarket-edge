@@ -1,0 +1,71 @@
+{
+  "lastUpdated": "2026-02-03",
+  "whales": [
+    {
+      "name": "Domer",
+      "wallet": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+      "twitter": "@Domahhhh",
+      "activeSince": "2020",
+      "estimatedProfit": "$1M+",
+      "totalVolume": "$300M",
+      "marketsTraded": 5000,
+      "specialty": ["politics", "liquidity-provision"],
+      "style": "Mixed",
+      "degenLevel": "Mid",
+      "notes": "One of earliest users, was primary liquidity provider. Best bet: Kamala Harris as Dem nominee 2024."
+    },
+    {
+      "name": "Flipadelphia",
+      "wallet": "0x448861155279dbf833d041b963e3ac854599e319",
+      "twitter": null,
+      "activeSince": "2022",
+      "estimatedProfit": "$250K+",
+      "specialty": ["politics", "US-elections", "international-elections"],
+      "style": "Mixed",
+      "degenLevel": "Mid",
+      "notes": "High win rate, disciplined analytical approach. Focus on political markets."
+    },
+    {
+      "name": "sigh",
+      "wallet": "0x6b3d278a0a62230364f55f1684ad24c1c12d76dd",
+      "twitter": null,
+      "activeSince": "2022",
+      "estimatedProfit": "$200K+",
+      "specialty": ["politics", "geopolitics", "conflict"],
+      "style": "Conservative",
+      "degenLevel": "Soft",
+      "notes": "Known for Russia/Ukraine market success. Precise and patient. Also runs cynical-reason account."
+    },
+    {
+      "name": "Verrissimus",
+      "wallet": "0x9b979a065641e8cfde3022a30ed2d9415cf55e12",
+      "twitter": "@verrissimus",
+      "activeSince": "2021",
+      "estimatedProfit": "Unknown",
+      "specialty": ["sports", "basketball", "UFC"],
+      "style": "Mixed",
+      "degenLevel": "Soft",
+      "notes": "Top sports trader. Deep knowledge of athletes, game dynamics, betting psychology."
+    },
+    {
+      "name": "Fredi9999/Theo4",
+      "wallet": "UNKNOWN - Need to find",
+      "twitter": null,
+      "activeSince": "2024",
+      "estimatedProfit": "$85M",
+      "specialty": ["politics", "information-arbitrage"],
+      "style": "Aggressive",
+      "degenLevel": "High",
+      "notes": "French trader (Théo). Made $85M betting on Trump 2024 using private polling data ('neighbor effect')."
+    }
+  ],
+  "toResearch": [
+    "StrideR - https://polynoob.com/strider/",
+    "Anjun - https://polynoob.com/anjun/",
+    "PROPHET.NOTES - https://polynoob.com/prophet-notes/",
+    "Scottilicious - https://polynoob.com/scottilicious/",
+    "BuckMySalls - https://polynoob.com/buckmysalls/",
+    "aenews - https://polynoob.com/aenews2/",
+    "HyperLiquid0xb - Sports, $1.4M profit"
+  ]
+}

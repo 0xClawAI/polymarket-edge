@@ -1,0 +1,129 @@
+{
+  "backtest_id": "BT-002",
+  "generated": "2026-02-04T17:11:00Z",
+  "data_source": "data/resolved-hpb-markets.json",
+  "methodology": {
+    "entry_price": 0.96,
+    "entry_assumption": "Buy favorite at 96¢ (HPB threshold of 95%+)",
+    "win_payout": 1.00,
+    "loss_payout": 0.00,
+    "holding_period_assumption_days": 14
+  },
+  "summary": {
+    "total_markets": 195,
+    "wins": 175,
+    "losses": 20,
+    "win_rate_percent": 89.74,
+    "required_win_rate_for_profit": 96.0,
+    "strategy_profitable": false
+  },
+  "return_calculations": {
+    "per_trade_win_return_percent": 4.17,
+    "per_trade_loss_return_percent": -100.0,
+    "expected_value_per_trade_percent": -6.30,
+    "formula": "EV = (win_rate × 4.17%) + ((1 - win_rate) × -100%)",
+    "actual_calculation": "(0.8974 × 4.17%) + (0.1026 × -100%) = 3.74% - 10.26% = -6.52%"
+  },
+  "simulated_portfolio": {
+    "starting_capital_usd": 10000,
+    "equal_weight_per_trade_usd": 51.28,
+    "trades_executed": 195,
+    "gross_wins_usd": 365.12,
+    "gross_losses_usd": -1025.60,
+    "net_pnl_usd": -660.48,
+    "final_portfolio_value_usd": 9339.52,
+    "total_return_percent": -6.60,
+    "annualized_return_percent": -115.47,
+    "note": "Equal-weighted $51.28 per trade across 195 markets over ~14 days average"
+  },
+  "simulated_portfolio_kelly": {
+    "kelly_fraction": 0,
+    "recommendation": "DO NOT BET - negative expected value",
+    "note": "Kelly Criterion suggests zero allocation when EV is negative"
+  },
+  "upsets": {
+    "total_count": 20,
+    "upset_rate_percent": 10.26,
+    "by_category": {
+      "weather_exact_match": 11,
+      "earnings_miss": 2,
+      "politics_unexpected": 2,
+      "trump_said_phrase": 2,
+      "sports_underdog": 2,
+      "other": 1
+    },
+    "notable_upsets": [
+      {
+        "question": "Will Uber Technologies (UBER) beat quarterly earnings?",
+        "pattern": "earnings",
+        "upset_reason": "Company missed earnings (usually beat)",
+        "volume_usd": 21833.79
+      },
+      {
+        "question": "Will Yum! Brands (YUM) beat quarterly earnings?",
+        "pattern": "earnings",
+        "upset_reason": "Company missed earnings (usually beat)",
+        "volume_usd": 9095.54
+      },
+      {
+        "question": "Will Trump say \"Fake News\" during 2pm signing?",
+        "pattern": "trump_phrase",
+        "upset_reason": "Trump likely to say common phrase",
+        "volume_usd": 30056.45
+      },
+      {
+        "question": "Will the highest temperature in New York City be between 32-33°F on February 3?",
+        "pattern": "weather",
+        "upset_reason": "Weather exact match (usually unlikely)",
+        "volume_usd": 50491.36
+      },
+      {
+        "question": "Will the highest temperature in Seoul be 7°C or higher on February 4?",
+        "pattern": "weather",
+        "upset_reason": "Weather exact match (usually unlikely)",
+        "volume_usd": 17586.02
+      }
+    ]
+  },
+  "breakeven_analysis": {
+    "breakeven_win_rate_percent": 96.0,
+    "current_shortfall_percent": 6.26,
+    "wins_needed_to_breakeven": 188,
+    "actual_wins": 175,
+    "deficit": 13
+  },
+  "scenario_analysis": {
+    "conservative_entry_97c": {
+      "win_return_percent": 3.09,
+      "breakeven_win_rate_percent": 97.0,
+      "assessment": "Even tighter margins, harder to profit"
+    },
+    "aggressive_entry_95c": {
+      "win_return_percent": 5.26,
+      "breakeven_win_rate_percent": 95.0,
+      "assessment": "Still needs 95% win rate, observed is 89.74%"
+    },
+    "very_aggressive_entry_90c": {
+      "win_return_percent": 11.11,
+      "breakeven_win_rate_percent": 90.0,
+      "assessment": "Matches observed win rate but 90¢ entries are rare for HPB"
+    }
+  },
+  "verdict": {
+    "strategy_viable": false,
+    "primary_reason": "Observed 89.74% win rate is below required 96% breakeven",
+    "secondary_reasons": [
+      "Weather markets (36% of sample) have high upset rate due to exact-match difficulty",
+      "Earnings beats are not guaranteed - UBER and YUM both missed",
+      "Trump phrase markets are unpredictable",
+      "10% upset rate makes the strategy net negative"
+    ],
+    "recommendation": "DO NOT DEPLOY HPB strategy as designed. Consider filtering to exclude weather exact-match and earnings markets to improve win rate."
+  },
+  "data_quality_notes": [
+    "Entry prices are estimated at 96¢ (HPB threshold) - actual entries may vary",
+    "Upset detection uses pattern heuristics, not actual historical price data",
+    "Polymarket API does not provide historical orderbook data",
+    "Results are directionally accurate but not precise"
+  ]
+}

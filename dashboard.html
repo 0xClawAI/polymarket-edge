@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Polymarket Edge - Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0d1117;
+      color: #c9d1d9;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    
+    /* Header with stats */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    
+    .project-name { font-size: 26px; font-weight: 700; color: #f0f6fc; }
+    
+    .stats-row {
+      display: flex;
+      gap: 20px;
+    }
+    
+    .stat-card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 12px 20px;
+      text-align: center;
+    }
+    
+    .stat-value { font-size: 24px; font-weight: 700; color: #7ee787; }
+    .stat-value.pending { color: #ffa657; }
+    .stat-label { font-size: 11px; color: #8b949e; text-transform: uppercase; letter-spacing: 0.5px; }
+    
+    /* Phase Tabs */
+    .phase-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 20px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid #30363d;
+    }
+    
+    .phase-tab {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 16px;
+      border-radius: 16px;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    
+    .phase-tab.pending { background: #21262d; color: #6e7681; }
+    .phase-tab.active { background: #238636; color: white; }
+    .phase-tab.complete { background: #1f6feb; color: white; }
+    .phase-tab.selected { box-shadow: 0 0 0 2px #58a6ff; }
+    
+    .phase-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .phase-tab.pending .phase-dot { background: #484f58; }
+    .phase-tab.active .phase-dot { background: #7ee787; animation: pulse 2s infinite; }
+    .phase-tab.complete .phase-dot { background: #a5d6ff; }
+    
+    .phase-task-count {
+      background: rgba(0,0,0,0.2);
+      padding: 2px 8px;
+      border-radius: 10px;
+      font-size: 11px;
+      margin-left: 4px;
+    }
+    
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+    
+    /* Main Layout */
+    .main-layout {
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 20px;
+    }
+    
+    @media (max-width: 1000px) {
+      .main-layout { grid-template-columns: 1fr; }
+      .sidebar { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    }
+    
+    @media (max-width: 600px) {
+      .sidebar { grid-template-columns: 1fr; }
+      .board { grid-template-columns: 1fr 1fr; }
+    }
+    
+    /* Kanban Board */
+    .board {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+    
+    .column {
+      background: #161b22;
+      border-radius: 8px;
+      padding: 12px;
+      min-height: 400px;
+    }
+    
+    .column-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #30363d;
+    }
+    
+    .column.todo .column-header { border-color: #6e7681; }
+    .column.in_progress .column-header { border-color: #1f6feb; }
+    .column.testing .column-header { border-color: #ffa657; }
+    .column.done .column-header { border-color: #238636; }
+    
+    .column-title { font-size: 12px; font-weight: 600; color: #8b949e; text-transform: uppercase; }
+    .column-count { background: #30363d; padding: 2px 8px; border-radius: 10px; font-size: 11px; }
+    
+    /* Task Cards */
+    .task-card {
+      background: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 8px;
+      transition: all 0.15s;
+      cursor: default;
+    }
+    
+    .task-card:hover { border-color: #58a6ff; transform: translateY(-1px); }
+    .task-id { font-size: 10px; color: #6e7681; font-weight: 600; margin-bottom: 4px; }
+    .task-title { font-size: 13px; font-weight: 500; color: #f0f6fc; line-height: 1.3; }
+    .task-meta { margin-top: 8px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .task-type {
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 3px;
+      background: #388bfd20;
+      color: #58a6ff;
+    }
+    .task-assignee {
+      font-size: 11px;
+      color: #7ee787;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .assignee-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #7ee787;
+      animation: pulse 2s infinite;
+    }
+    
+    /* Sidebar */
+    .sidebar { display: flex; flex-direction: column; gap: 15px; }
+    
+    .panel {
+      background: #161b22;
+      border-radius: 8px;
+      padding: 12px;
+    }
+    
+    .panel-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: #8b949e;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 10px;
+    }
+    
+    /* Workers */
+    .worker-card {
+      background: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 10px;
+      margin-bottom: 8px;
+    }
+    
+    .worker-name { font-size: 13px; font-weight: 500; color: #f0f6fc; margin-bottom: 3px; }
+    .worker-task { font-size: 11px; color: #8b949e; margin-bottom: 4px; }
+    .worker-status {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10px;
+      color: #7ee787;
+    }
+    .status-dot { width: 5px; height: 5px; border-radius: 50%; background: #7ee787; animation: pulse 2s infinite; }
+    .status-dot.testing { background: #ffa657; }
+    
+    /* Activity Log */
+    .logs-container { max-height: 300px; overflow-y: auto; }
+    
+    .log-entry {
+      display: flex;
+      gap: 8px;
+      padding: 6px 0;
+      border-bottom: 1px solid #21262d;
+      font-size: 12px;
+      align-items: flex-start;
+    }
+    
+    .log-entry:last-child { border-bottom: none; }
+    .log-time { color: #6e7681; font-family: monospace; font-size: 10px; white-space: nowrap; min-width: 45px; }
+    .log-icon { font-size: 12px; }
+    .log-message { color: #c9d1d9; flex: 1; line-height: 1.3; }
+    
+    .no-items { color: #484f58; font-size: 12px; text-align: center; padding: 20px 10px; }
+    
+    /* Phase Summary (for completed phases) */
+    .phase-summary {
+      background: #161b22;
+      border-radius: 8px;
+      padding: 30px;
+      text-align: center;
+    }
+    
+    .summary-icon { font-size: 48px; margin-bottom: 15px; }
+    .summary-title { font-size: 20px; font-weight: 600; color: #f0f6fc; margin-bottom: 8px; }
+    .summary-subtitle { font-size: 14px; color: #7ee787; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="project-name" id="projectName">Loading...</div>
+    <div class="stats-row" id="statsRow"></div>
+  </div>
+  
+  <div class="phase-tabs" id="phaseTabs"></div>
+  
+  <div class="main-layout">
+    <div class="board-container" id="boardContainer"></div>
+    <div class="sidebar">
+      <div class="panel">
+        <div class="panel-title">Active Workers</div>
+        <div id="workersContainer"><div class="no-items">No active workers</div></div>
+      </div>
+      <div class="panel">
+        <div class="panel-title">Activity Log</div>
+        <div class="logs-container" id="logsContainer"><div class="no-items">No activity</div></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let state = null;
+    let selectedPhase = null;
+    
+    async function loadState() {
+      try {
+        const resp = await fetch('state.json?' + Date.now());
+        state = await resp.json();
+        render();
+      } catch (e) { console.error('Load failed:', e); }
+    }
+    
+    function render() {
+      if (!state) return;
+      document.getElementById('projectName').textContent = state.project || 'Untitled';
+      renderStats();
+      renderPhaseTabs();
+      renderBoard();
+      renderWorkers();
+      renderLogs();
+    }
+    
+    function renderStats() {
+      const tasks = state.tasks || [];
+      const current = state.currentPhase;
+      const phaseTasks = tasks.filter(t => t.phase === current);
+      const done = phaseTasks.filter(t => t.status === 'done').length;
+      const inProgress = phaseTasks.filter(t => t.status === 'in_progress' || t.status === 'testing').length;
+      
+      document.getElementById('statsRow').innerHTML = `
+        <div class="stat-card">
+          <div class="stat-value">${done}/${phaseTasks.length}</div>
+          <div class="stat-label">Phase Tasks</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value ${inProgress ? 'pending' : ''}">${inProgress}</div>
+          <div class="stat-label">In Progress</div>
+        </div>
+      `;
+    }
+    
+    function renderPhaseTabs() {
+      const container = document.getElementById('phaseTabs');
+      const phases = state.phases || [];
+      if (!selectedPhase) selectedPhase = state.currentPhase || phases[0]?.name;
+      
+      const tasks = state.tasks || [];
+      
+      container.innerHTML = phases.map(p => {
+        const phaseTasks = tasks.filter(t => t.phase === p.name);
+        const done = phaseTasks.filter(t => t.status === 'done').length;
+        const countBadge = phaseTasks.length ? `<span class="phase-task-count">${done}/${phaseTasks.length}</span>` : '';
+        
+        return `
+          <div class="phase-tab ${p.status} ${p.name === selectedPhase ? 'selected' : ''}" 
+               onclick="selectPhase('${p.name}')">
+            <div class="phase-dot"></div>
+            <span>${p.name}</span>
+            ${countBadge}
+          </div>
+        `;
+      }).join('');
+    }
+    
+    function selectPhase(name) { selectedPhase = name; render(); }
+    
+    function renderBoard() {
+      const container = document.getElementById('boardContainer');
+      const phase = state.phases?.find(p => p.name === selectedPhase);
+      
+      if (phase?.status === 'complete') {
+        const tasks = (state.tasks || []).filter(t => t.phase === selectedPhase);
+        container.innerHTML = `
+          <div class="phase-summary">
+            <div class="summary-icon">✅</div>
+            <div class="summary-title">${selectedPhase} Complete</div>
+            <div class="summary-subtitle">${tasks.length} tasks finished</div>
+          </div>
+        `;
+        return;
+      }
+      
+      const tasks = (state.tasks || []).filter(t => t.phase === selectedPhase);
+      const cols = {
+        todo: tasks.filter(t => t.status === 'todo'),
+        in_progress: tasks.filter(t => t.status === 'in_progress'),
+        testing: tasks.filter(t => t.status === 'testing'),
+        done: tasks.filter(t => t.status === 'done')
+      };
+      
+      container.innerHTML = `<div class="board">
+        ${renderColumn('todo', 'Todo', cols.todo)}
+        ${renderColumn('in_progress', 'In Progress', cols.in_progress)}
+        ${renderColumn('testing', 'Testing', cols.testing)}
+        ${renderColumn('done', 'Done', cols.done)}
+      </div>`;
+    }
+    
+    function renderColumn(id, title, tasks) {
+      return `<div class="column ${id}">
+        <div class="column-header">
+          <span class="column-title">${title}</span>
+          <span class="column-count">${tasks.length}</span>
+        </div>
+        ${tasks.map(renderTask).join('') || ''}
+      </div>`;
+    }
+    
+    function renderTask(t) {
+      return `<div class="task-card">
+        <div class="task-id">${t.id}</div>
+        <div class="task-title">${t.title}</div>
+        <div class="task-meta">
+          ${t.type ? `<span class="task-type">${t.type}</span>` : ''}
+          ${t.assignee ? `<span class="task-assignee"><span class="assignee-dot"></span>${t.assignee}</span>` : ''}
+        </div>
+      </div>`;
+    }
+    
+    function renderWorkers() {
+      const container = document.getElementById('workersContainer');
+      const workers = (state.workers || []).filter(w => w.status === 'active' || w.status === 'testing');
+      
+      if (!workers.length) { container.innerHTML = '<div class="no-items">No active workers</div>'; return; }
+      
+      container.innerHTML = workers.map(w => `
+        <div class="worker-card">
+          <div class="worker-name">${w.name}</div>
+          <div class="worker-task">${w.task}</div>
+          <div class="worker-status">
+            <span class="status-dot ${w.status}"></span>
+            ${w.status}
+          </div>
+        </div>
+      `).join('');
+    }
+    
+    function renderLogs() {
+      const container = document.getElementById('logsContainer');
+      const activity = state.activity || [];
+      
+      if (!activity.length) { container.innerHTML = '<div class="no-items">No activity</div>'; return; }
+      
+      const icons = {spawn:'🚀', complete:'✅', fail:'❌', audit:'🔍', phase:'📦', start:'▶️'};
+      
+      container.innerHTML = activity.slice(-20).reverse().map(a => {
+        const time = new Date(a.time).toLocaleTimeString([], {hour:'2-digit', minute:'2-digit'});
+        return `<div class="log-entry">
+          <span class="log-time">${time}</span>
+          <span class="log-icon">${icons[a.type] || '📝'}</span>
+          <span class="log-message">${a.message}</span>
+        </div>`;
+      }).join('');
+    }
+    
+    loadState();
+    setInterval(loadState, 3000);
+  </script>
+</body>
+</html>

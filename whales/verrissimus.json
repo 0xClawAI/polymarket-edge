@@ -1,0 +1,102 @@
+{
+  "name": "Verrissimus",
+  "wallet": "0x9b979a065641e8cfde3022a30ed2d9415cf55e12",
+  "twitter": "@verrissimus",
+  "status": "inactive (positions resolved)",
+  "tradingSince": "2021",
+  "currentValue": "$0 (all positions resolved)",
+  "estimatedProfit": "Unknown - mixed results",
+  
+  "profile": {
+    "background": "Sports specialist focusing on basketball and UFC. Deep knowledge of athletes and game dynamics. Currently at $0 suggests either profits withdrawn or net loss.",
+    "expertise": ["sports", "basketball", "UFC", "combat-sports"],
+    "degenLevel": "Soft",
+    "style": "Mixed - sports analytics focused"
+  },
+  
+  "strategyAnalysis": {
+    "primaryStrategy": "Sports Domain Expertise",
+    "description": "Focuses on sports where deep knowledge of athletes, teams, and game dynamics provides edge. NBA and UFC are primary markets.",
+    
+    "entryTiming": {
+      "pattern": "Pre-event positioning based on analysis",
+      "speed": "Before game day, not live betting",
+      "trigger": "Statistical edge identification",
+      "notes": "Gets in when lines are soft"
+    },
+    
+    "exitTiming": {
+      "pattern": "Holds to event resolution",
+      "prematureExit": "Sometimes - if live odds shift favorably",
+      "notes": "Sports markets resolve quickly - hours to days"
+    },
+    
+    "positionSizing": {
+      "typical": "Unknown",
+      "maximum": "Unknown",
+      "riskManagement": "Appears standard for sports bettors"
+    },
+    
+    "marketSelection": {
+      "preferred": [
+        "NBA basketball",
+        "UFC fights",
+        "Major sports championships",
+        "Player performance markets"
+      ],
+      "avoided": "Politics, crypto, geopolitics",
+      "criteria": "Deep statistical and qualitative sports knowledge"
+    }
+  },
+  
+  "keyInsights": [
+    "Sports betting requires different edge than politics",
+    "Statistical models + qualitative athlete knowledge",
+    "UFC is niche - fewer sophisticated competitors",
+    "Current $0 balance is cautionary - sports betting has higher variance"
+  ],
+  
+  "sportsEdgeComponents": {
+    "statistical": [
+      "Player performance metrics",
+      "Team matchup analysis",
+      "Historical performance data",
+      "Injury impact modeling"
+    ],
+    "qualitative": [
+      "Fighter psychology and training camps",
+      "Team chemistry and morale",
+      "Coaching strategies",
+      "Media/pressure factors"
+    ]
+  },
+  
+  "cautionaryNote": {
+    "currentBalance": "$0",
+    "interpretation": "Either: (1) Withdrew all profits, or (2) Net loss",
+    "implication": "Sports betting on Polymarket may be harder than politics",
+    "possibleReasons": [
+      "Sports markets more efficient (traditional sportsbook arbitrage)",
+      "Higher variance than political markets",
+      "Sharp money more prevalent in sports",
+      "Smaller edge windows"
+    ]
+  },
+  
+  "notableTrades": [
+    {
+      "market": "NBA and UFC markets",
+      "result": "Mixed",
+      "notes": "Known for sports trading"
+    }
+  ],
+  
+  "lessonsForUs": [
+    "Sports betting edge may be smaller than politics on Polymarket",
+    "Traditional sportsbooks compete for same markets",
+    "Higher variance than slow-resolving political markets",
+    "Consider whether sports edge exists vs. efficient markets"
+  ],
+  
+  "lastUpdated": "2026-02-03"
+}

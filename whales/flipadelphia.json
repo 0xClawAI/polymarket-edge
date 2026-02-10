@@ -1,0 +1,90 @@
+{
+  "name": "Flipadelphia",
+  "wallet": "0x448861155279dbf833d041b963e3ac854599e319",
+  "twitter": null,
+  "status": "active",
+  "tradingSince": "2022",
+  "currentValue": "$785,000",
+  "estimatedProfit": "$250K+",
+  
+  "profile": {
+    "background": "Anonymous trader with disciplined analytical approach. High win rate suggests systematic methodology.",
+    "expertise": ["US-elections", "international-elections", "geopolitics", "sports"],
+    "degenLevel": "Mid",
+    "style": "Mixed - analytical, contrarian"
+  },
+  
+  "strategyAnalysis": {
+    "primaryStrategy": "Geo NO + Sports",
+    "description": "Specializes in betting NO on geopolitical events (things WON'T happen) combined with selective sports positions. The 'NO' bias exploits retail tendency to overweight dramatic outcomes.",
+    
+    "entryTiming": {
+      "pattern": "Contrarian - enters when retail overprices YES",
+      "speed": "Calculated, not rushed",
+      "trigger": "Media hype creating mispricing on YES side",
+      "notes": "Buys NO when 'something dramatic' gets overpriced"
+    },
+    
+    "exitTiming": {
+      "pattern": "Holds to resolution",
+      "prematureExit": "Sells if fundamentals change",
+      "notes": "Patient - geopolitical NO positions can take months"
+    },
+    
+    "positionSizing": {
+      "typical": "5-15% per position (estimated)",
+      "maximum": "20-30% on high conviction",
+      "riskManagement": "Diversified across event types, timeline spread"
+    },
+    
+    "marketSelection": {
+      "preferred": [
+        "Geopolitical 'will X happen' markets (takes NO)",
+        "US elections",
+        "International elections",
+        "Major sports events"
+      ],
+      "avoided": "Mention markets, crypto volatility plays",
+      "criteria": "Events where retail overestimates probability of dramatic outcomes"
+    }
+  },
+  
+  "keyInsights": [
+    "The 'NO bias' is real - retail overprices exciting/scary outcomes",
+    "Geopolitics is slow - most dramatic scenarios don't happen",
+    "Sports adds diversification with faster resolution",
+    "High win rate suggests systematic approach, not luck"
+  ],
+  
+  "strategyRationale": {
+    "whyGeopoliticalNO": [
+      "Wars don't start as often as markets price",
+      "Dramatic political events are overestimated",
+      "Media hype creates mispricing opportunities",
+      "NO positions compound at 90-99% probability levels"
+    ],
+    "whySports": [
+      "Faster resolution than geopolitics",
+      "Diversification",
+      "Different analytical edge (statistics vs. politics)",
+      "More objective resolution criteria"
+    ]
+  },
+  
+  "notableTrades": [
+    {
+      "market": "US Elections 2024",
+      "result": "Profitable",
+      "notes": "Primary specialty"
+    }
+  ],
+  
+  "lessonsForUs": [
+    "Betting NO on geopolitical drama is systematically undervalued",
+    "Combining slow (geo) and fast (sports) resolution diversifies risk",
+    "High win rate > high single-trade profit",
+    "Anonymous traders can be highly systematic"
+  ],
+  
+  "lastUpdated": "2026-02-03"
+}

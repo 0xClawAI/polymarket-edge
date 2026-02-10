@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-02-03T20:38:50.391974",
+  "criteria": {
+    "min_sharpe": 1.5,
+    "min_trades": 30
+  },
+  "qualified_count": 20,
+  "whales": [
+    {
+      "wallet": "0xa5ea13a81d2b7e8e424b182bdc1db08e756bd96a",
+      "name": "bossoskil1",
+      "sharpe": 7.87,
+      "win_rate": 0.2,
+      "total_trades": 489,
+      "profit": 554077
+    },
+    {
+      "wallet": "0xb8e6281d22dc80e08885ebc7d819da9bf8cdd504",
+      "name": "ball52759",
+      "sharpe": 7.19,
+      "win_rate": 63.2,
+      "total_trades": 500,
+      "profit": 232138
+    },
+    {
+      "wallet": "0x9976874011b081e1e408444c579f48aa5b5967da",
+      "name": "BWArmageddon",
+      "sharpe": 6.67,
+      "win_rate": 0.3,
+      "total_trades": 341,
+      "profit": 759907
+    },
+    {
+      "wallet": "0xbddf61af533ff524d27154e589d2d7a81510c684",
+      "name": "Countryside",
+      "sharpe": 5.74,
+      "win_rate": 65.7,
+      "total_trades": 226,
+      "profit": 100000
+    },
+    {
+      "wallet": "0xd0b4c4c020abdc88ad9a884f999f3d8cff8ffed6",
+      "name": "MrSparklySimpsons",
+      "sharpe": 5.48,
+      "win_rate": 0.2,
+      "total_trades": 500,
+      "profit": 655571
+    },
+    {
+      "wallet": "0xead152b855effa6b5b5837f53b24c0756830c76a",
+      "name": "elkmonkey",
+      "sharpe": 4.59,
+      "win_rate": 66.7,
+      "total_trades": 500,
+      "profit": 292000
+    },
+    {
+      "wallet": "0xd25c72ac0928385610611c8148803dc717334d20",
+      "name": "FeatherLeather",
+      "sharpe": 3.93,
+      "win_rate": 65.3,
+      "total_trades": 98,
+      "profit": 1823591
+    },
+    {
+      "wallet": "0xc257ea7e3a81ca8e16df8935d44d513959fa358e",
+      "name": "FollowMeABC123",
+      "sharpe": 3.8,
+      "win_rate": 0.2,
+      "total_trades": 500,
+      "profit": 90000
+    },
+    {
+      "wallet": "0x492442eab586f242b53bda933fd5de859c8a3782",
+      "name": "0x492442...c8a3782",
+      "sharpe": 3.67,
+      "win_rate": 55.4,
+      "total_trades": 500,
+      "profit": 1162080
+    },
+    {
+      "wallet": "0xee613b3fc183ee44f9da9c05f53e2da107e3debf",
+      "name": "sovereign2013",
+      "sharpe": 3.64,
+      "win_rate": 69.2,
+      "total_trades": 500,
+      "profit": 327392
+    },
+    {
+      "wallet": "0xdc876e6873772d38716fda7f2452a78d426d7ab6",
+      "name": "432614799197",
+      "sharpe": 2.67,
+      "win_rate": 67.3,
+      "total_trades": 500,
+      "profit": 480819
+    },
+    {
+      "wallet": "0x96489abcb9f583d6835c8ef95ffc923d05a86825",
+      "name": "anoin123",
+      "sharpe": 2.52,
+      "win_rate": 0.4,
+      "total_trades": 240,
+      "profit": 848654
+    },
+    {
+      "wallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+      "name": "beachboy4",
+      "sharpe": 2.29,
+      "win_rate": 64.9,
+      "total_trades": 500,
+      "profit": 815935
+    },
+    {
+      "wallet": "0x03e8a544e97eeff5753bc1e90d46e5ef22af1697",
+      "name": "weflyhigh",
+      "sharpe": 2.05,
+      "win_rate": 0.3,
+      "total_trades": 369,
+      "profit": 394426
+    },
+    {
+      "wallet": "0x1979ae6b7e6534de9c4539d0c205e582ca637c9d",
+      "name": "0x1979ae...637c9d",
+      "sharpe": 1.94,
+      "win_rate": 56.6,
+      "total_trades": 500,
+      "profit": 134289
+    },
+    {
+      "wallet": "0x2537fa3357f0e42fa283b8d0338390dda0b6bff9",
+      "name": "herewego446",
+      "sharpe": 1.91,
+      "win_rate": 64.5,
+      "total_trades": 227,
+      "profit": 239556
+    },
+    {
+      "wallet": "0xdb27bf2ac5d428a9c63dbc914611036855a6c56e",
+      "name": "DrPufferfish",
+      "sharpe": 1.79,
+      "win_rate": 61.9,
+      "total_trades": 500,
+      "profit": 197368
+    },
+    {
+      "wallet": "0xafbacaeeda63f31202759eff7f8126e49adfe61b",
+      "name": "SammySledge",
+      "sharpe": 1.71,
+      "win_rate": 0.2,
+      "total_trades": 500,
+      "profit": 185099
+    },
+    {
+      "wallet": "0x090a0d3fc9d68d3e16db70e3460e3e4b510801b4",
+      "name": "slight-",
+      "sharpe": 1.68,
+      "win_rate": 0.2,
+      "total_trades": 500,
+      "profit": 145956
+    },
+    {
+      "wallet": "0xbacd00c9080a82ded56f504ee8810af732b0ab35",
+      "name": "ScottyNooo",
+      "sharpe": 1.66,
+      "win_rate": 63.5,
+      "total_trades": 500,
+      "profit": 165102
+    }
+  ]
+}

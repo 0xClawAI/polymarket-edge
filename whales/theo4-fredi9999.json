@@ -1,0 +1,101 @@
+{
+  "name": "Theo4 / Fredi9999 (French Whale)",
+  "wallet": "Multiple wallets - cluster of ~10 addresses",
+  "twitter": null,
+  "status": "active",
+  "tradingSince": "2024",
+  "currentValue": "Unknown",
+  "estimatedProfit": "$85M (single election)",
+  
+  "profile": {
+    "background": "French trader, former Wall Street. Real name Théo. Made $85M on Trump 2024 election using private polling methodology. Used 'neighbor effect' polling to identify systematic market mispricing.",
+    "expertise": ["US-politics", "private-polling", "information-arbitrage"],
+    "degenLevel": "High",
+    "style": "Aggressive - all-in on high conviction"
+  },
+  
+  "strategyAnalysis": {
+    "primaryStrategy": "Information Arbitrage via Private Research",
+    "description": "Commissioned private polls asking 'who will your NEIGHBOR vote for' instead of direct voting intention. This 'neighbor effect' exposed systematic polling bias, giving massive information edge.",
+    
+    "entryTiming": {
+      "pattern": "Gradual then aggressive accumulation",
+      "speed": "Built position over weeks/months",
+      "trigger": "Private polling data diverging from public consensus",
+      "notes": "Went from 30% position to all-in when data confirmed"
+    },
+    
+    "exitTiming": {
+      "pattern": "Held to resolution",
+      "prematureExit": "No - maximum conviction",
+      "notes": "Didn't sell even when attacked as market manipulator"
+    },
+    
+    "positionSizing": {
+      "typical": "Started at 30% of capital",
+      "maximum": "100% - sold liquid assets to bet more",
+      "riskManagement": "Extreme concentration when conviction highest"
+    },
+    
+    "marketSelection": {
+      "preferred": [
+        "Major political elections",
+        "Events where private research can provide edge"
+      ],
+      "avoided": "Markets where no information advantage possible",
+      "criteria": "Ability to conduct original research"
+    }
+  },
+  
+  "keyInsights": [
+    "Original research methodology is the ultimate edge",
+    "Asking better questions > knowing more facts",
+    "$100K in polls → $85M return (850x ROI on research)",
+    "Extreme concentration works when conviction is justified",
+    "Being contrarian to all public information requires nerve"
+  ],
+  
+  "neighborEffectMethodology": {
+    "problem": "Direct polls have 'shy voter' bias - people don't admit unpopular preferences",
+    "solution": "Ask 'who will your NEIGHBOR vote for' - removes social desirability bias",
+    "result": "Revealed systematic Trump undercount in swing states",
+    "cost": "<$100,000 for YouGov polls in PA, MI, WI",
+    "return": "$85,000,000"
+  },
+  
+  "riskProfile": {
+    "approach": "All-or-nothing on once-in-4-years opportunity",
+    "justification": "Presidential elections are rare, edge was enormous",
+    "wouldNotRecommend": "For most traders - requires unique edge",
+    "caveat": "Survivorship bias - many all-in bettors go to zero"
+  },
+  
+  "notableTrades": [
+    {
+      "market": "2024 US Presidential Election - Trump Win",
+      "result": "$85M profit",
+      "notes": "Largest documented Polymarket win ever"
+    }
+  ],
+  
+  "lessonsForUs": [
+    "Original research > aggregating public information",
+    "The question you ask matters more than the answer you get",
+    "Once-in-4-years opportunities justify extreme concentration",
+    "Private polling is accessible (<$100K) but requires methodology",
+    "This strategy is NOT replicable without similar research edge"
+  ],
+  
+  "replicability": {
+    "score": "Very Low",
+    "barriers": [
+      "Requires $50K-100K+ for quality private polling",
+      "Needs original research methodology",
+      "Presidential elections only every 4 years",
+      "Markets now expect this - edge may be arbitraged away"
+    ],
+    "adaptation": "The PRINCIPLE (original research > public info) is replicable, not the specific method"
+  },
+  
+  "lastUpdated": "2026-02-03"
+}

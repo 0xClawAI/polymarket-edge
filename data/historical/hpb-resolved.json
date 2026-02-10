@@ -1,0 +1,909 @@
+{
+  "generated": "2026-02-03T21:30:38.686958",
+  "cutoffDate": "2025-11-05T21:29:50.394460",
+  "totalScanned": 50,
+  "hpbMarketsCount": 50,
+  "complete": true,
+  "markets": [
+    {
+      "question": "Jalen Brunson: Points O/U 26.5",
+      "closedTime": "2026-02-04 05:27:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174025,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "OG Anunoby: Points O/U 16.5",
+      "closedTime": "2026-02-04 05:27:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170421,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Karl-Anthony Towns: Rebounds O/U 12.5",
+      "closedTime": "2026-02-04 05:27:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170421,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Tyler Kolek: Points O/U 6.5",
+      "closedTime": "2026-02-04 05:27:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174028,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Kyshawn George: Points O/U 15.5",
+      "closedTime": "2026-02-04 05:27:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174018,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Landry Shamet: Points O/U 7.5",
+      "closedTime": "2026-02-04 05:27:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170421,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Bub Carrington: Assists O/U 4.5",
+      "closedTime": "2026-02-04 05:27:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174016,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Will Elon Musk post 180-199 tweets from January 30 to February 6, 2026?",
+      "closedTime": "2026-02-04 05:26:28+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1769493616,
+          "daysToResolution": 8,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Jalen Brunson: Assists O/U 5.5",
+      "closedTime": "2026-02-04 05:26:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174022,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Josh Hart: Assists O/U 5.5",
+      "closedTime": "2026-02-04 05:26:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170412,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Jalen Brunson: Assists O/U 6.5",
+      "closedTime": "2026-02-04 05:26:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174016,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Penguins (-1.5)",
+      "closedTime": "2026-02-04 05:26:10+00",
+      "outcomes": [
+        "Penguins",
+        "Islanders"
+      ],
+      "winningOutcome": "Islanders",
+      "highProbOutcomes": [
+        {
+          "outcome": "Islanders",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177614,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Bub Carrington: Rebounds O/U 3.5",
+      "closedTime": "2026-02-04 05:26:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174020,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Tyler Kolek: Assists O/U 3.5",
+      "closedTime": "2026-02-04 05:26:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174016,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Kyshawn George: Rebounds O/U 4.5",
+      "closedTime": "2026-02-04 05:25:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174021,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Khris Middleton: Rebounds O/U 3.5",
+      "closedTime": "2026-02-04 05:25:08+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174026,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Penguins vs. Islanders",
+      "closedTime": "2026-02-04 05:25:08+00",
+      "outcomes": [
+        "Penguins",
+        "Islanders"
+      ],
+      "winningOutcome": "Islanders",
+      "highProbOutcomes": [
+        {
+          "outcome": "Islanders",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177615,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Kyshawn George: Assists O/U 4.5",
+      "closedTime": "2026-02-04 05:25:06+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174011,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Tyler Kolek: Assists O/U 4.5",
+      "closedTime": "2026-02-04 05:25:06+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174021,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Mikal Bridges: Assists O/U 3.5",
+      "closedTime": "2026-02-04 05:25:06+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174019,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Bulls (-2.5)",
+      "closedTime": "2026-02-04 05:25:06+00",
+      "outcomes": [
+        "Bulls",
+        "Bucks"
+      ],
+      "winningOutcome": "Bucks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Bucks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174020,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Bulls (-3.5)",
+      "closedTime": "2026-02-04 05:25:04+00",
+      "outcomes": [
+        "Bulls",
+        "Bucks"
+      ],
+      "winningOutcome": "Bucks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Bucks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174012,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Knicks (-14.5)",
+      "closedTime": "2026-02-04 05:24:10+00",
+      "outcomes": [
+        "Knicks",
+        "Wizards"
+      ],
+      "winningOutcome": "Knicks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Knicks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174029,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Knicks (-13.5)",
+      "closedTime": "2026-02-04 05:24:10+00",
+      "outcomes": [
+        "Knicks",
+        "Wizards"
+      ],
+      "winningOutcome": "Knicks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Knicks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170412,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Knicks vs. Wizards",
+      "closedTime": "2026-02-04 05:24:08+00",
+      "outcomes": [
+        "Knicks",
+        "Wizards"
+      ],
+      "winningOutcome": "Knicks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Knicks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770166815,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "St. John's Red Storm vs. DePaul Blue Demons",
+      "closedTime": "2026-02-04 05:24:08+00",
+      "outcomes": [
+        "St. John's Red Storm",
+        "DePaul Blue Demons"
+      ],
+      "winningOutcome": "St. John's Red Storm",
+      "highProbOutcomes": [
+        {
+          "outcome": "St. John's Red Storm",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177618,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Bulls vs. Bucks",
+      "closedTime": "2026-02-04 05:24:08+00",
+      "outcomes": [
+        "Bulls",
+        "Bucks"
+      ],
+      "winningOutcome": "Bucks",
+      "highProbOutcomes": [
+        {
+          "outcome": "Bucks",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174028,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Blue Jackets vs. Devils",
+      "closedTime": "2026-02-04 05:23:32+00",
+      "outcomes": [
+        "Blue Jackets",
+        "Devils"
+      ],
+      "winningOutcome": "Blue Jackets",
+      "highProbOutcomes": [
+        {
+          "outcome": "Blue Jackets",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174018,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Total Kills Over/Under 45.5 in Game 1?",
+      "closedTime": "2026-02-04 05:23:14+00",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "winningOutcome": "Under",
+      "highProbOutcomes": [
+        {
+          "outcome": "Under",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770152418,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Norman Powell: Assists O/U 2.5",
+      "closedTime": "2026-02-04 05:23:14+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770159626,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Total Kills Over/Under 43.5 in Game 1?",
+      "closedTime": "2026-02-04 05:23:12+00",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "winningOutcome": "Over",
+      "highProbOutcomes": [
+        {
+          "outcome": "Over",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770152412,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Sabres vs. Lightning: O/U 6.5",
+      "closedTime": "2026-02-04 05:23:12+00",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "winningOutcome": "Over",
+      "highProbOutcomes": [
+        {
+          "outcome": "Over",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177620,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Sabres vs. Lightning",
+      "closedTime": "2026-02-04 05:22:14+00",
+      "outcomes": [
+        "Sabres",
+        "Lightning"
+      ],
+      "winningOutcome": "Lightning",
+      "highProbOutcomes": [
+        {
+          "outcome": "Lightning",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177615,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Jalen Johnson: Assists O/U 7.5",
+      "closedTime": "2026-02-04 05:22:14+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174014,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Jaime Jaquez Jr.: Assists O/U 4.5",
+      "closedTime": "2026-02-04 05:22:14+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177619,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Lightning (-1.5)",
+      "closedTime": "2026-02-04 05:22:12+00",
+      "outcomes": [
+        "Lightning",
+        "Sabres"
+      ],
+      "winningOutcome": "Sabres",
+      "highProbOutcomes": [
+        {
+          "outcome": "Sabres",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174013,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Andrew Wiggins: Assists O/U 2.5",
+      "closedTime": "2026-02-04 05:22:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770159623,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Pelle Larsson: Assists O/U 3.5",
+      "closedTime": "2026-02-04 05:22:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177618,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Dyson Daniels: Assists O/U 6.5",
+      "closedTime": "2026-02-04 05:22:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177617,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Nickeil Alexander-Walker: Assists O/U 3.5",
+      "closedTime": "2026-02-04 05:22:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174017,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "CJ McCollum: Assists O/U 3.5",
+      "closedTime": "2026-02-04 05:22:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177615,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Davion Mitchell: Assists O/U 6.5",
+      "closedTime": "2026-02-04 05:22:10+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174023,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Total Kills Over/Under 44.5 in Game 1?",
+      "closedTime": "2026-02-04 05:21:14+00",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "winningOutcome": "Under",
+      "highProbOutcomes": [
+        {
+          "outcome": "Under",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770152414,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Nickeil Alexander-Walker: Rebounds O/U 3.5",
+      "closedTime": "2026-02-04 05:21:14+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177619,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Knicks vs. Wizards: O/U 228.5",
+      "closedTime": "2026-02-04 05:21:14+00",
+      "outcomes": [
+        "Over",
+        "Under"
+      ],
+      "winningOutcome": "Over",
+      "highProbOutcomes": [
+        {
+          "outcome": "Over",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174012,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Bam Adebayo: Assists O/U 2.5",
+      "closedTime": "2026-02-04 05:21:12+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177614,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Norman Powell: Rebounds O/U 3.5",
+      "closedTime": "2026-02-04 05:20:20+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "No",
+      "highProbOutcomes": [
+        {
+          "outcome": "No",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770159617,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Spread: Murray State Racers (-6.5)",
+      "closedTime": "2026-02-04 05:20:20+00",
+      "outcomes": [
+        "Murray State Racers",
+        "UIC Flames"
+      ],
+      "winningOutcome": "Murray State Racers",
+      "highProbOutcomes": [
+        {
+          "outcome": "Murray State Racers",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770177621,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "UIC Flames vs. Murray State Racers",
+      "closedTime": "2026-02-04 05:20:18+00",
+      "outcomes": [
+        "UIC Flames",
+        "Murray State Racers"
+      ],
+      "winningOutcome": "Murray State Racers",
+      "highProbOutcomes": [
+        {
+          "outcome": "Murray State Racers",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770174020,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    },
+    {
+      "question": "Zaccharie Risacher: Rebounds O/U 3.5",
+      "closedTime": "2026-02-04 05:20:18+00",
+      "outcomes": [
+        "Yes",
+        "No"
+      ],
+      "winningOutcome": "Yes",
+      "highProbOutcomes": [
+        {
+          "outcome": "Yes",
+          "maxPrice": 0.9995,
+          "first95Timestamp": 1770170412,
+          "daysToResolution": 0,
+          "actualResult": "WON"
+        }
+      ]
+    }
+  ]
+}

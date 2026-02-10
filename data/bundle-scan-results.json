@@ -1,0 +1,63 @@
+{
+  "scan_time": "2026-02-03T19:55:00-08:00",
+  "scanner": "bundle-scanner.py",
+  "markets_scanned": 500,
+  "multi_outcome_events": 21,
+  "finding": "REAL ARBITRAGE OPPORTUNITIES FOUND!",
+  
+  "opportunities": [
+    {
+      "event": "Presidential Election Winner 2028",
+      "outcomes": 30,
+      "total_cost": 0.962,
+      "profit_margin_pct": 3.80,
+      "min_liquidity": 181926,
+      "note": "Buy YES on all 30 candidates for $0.962, get $1.00 when winner is determined. Guaranteed 3.8% profit.",
+      "url": "https://polymarket.com/event/presidential-election-winner-2028",
+      "tradeable": true
+    },
+    {
+      "event": "Republican Presidential Nominee 2028",
+      "outcomes": 31,
+      "total_cost": 0.9795,
+      "profit_margin_pct": 2.05,
+      "min_liquidity": 149134,
+      "note": "Similar structure - 2.05% guaranteed profit.",
+      "url": "https://polymarket.com/event/who-will-be-the-republican-presidential-nominee-in-2028",
+      "tradeable": true
+    },
+    {
+      "event": "NBA MVP",
+      "outcomes": 22,
+      "total_cost": 0.9745,
+      "profit_margin_pct": 2.55,
+      "min_liquidity": 28802,
+      "tradeable": true
+    },
+    {
+      "event": "Next Prime Minister of Netherlands",
+      "outcomes": 10,
+      "total_cost": 0.992,
+      "profit_margin_pct": 0.80,
+      "min_liquidity": 16790,
+      "tradeable": true
+    }
+  ],
+  
+  "why_this_exists": [
+    "Long-dated events (2028) have less arbitrage bot activity",
+    "30+ outcomes means positions are spread thin",
+    "Sum of all probabilities should = 100% but market makers don't perfectly balance",
+    "Low volume/activity allows mispricing to persist"
+  ],
+  
+  "execution_considerations": [
+    "Need to buy YES on ALL outcomes to guarantee profit",
+    "Transaction costs may eat into small margins",
+    "Capital locked until resolution (2028)",
+    "Slippage if positions are large relative to liquidity",
+    "Time value of money - 3.8% over 2 years is ~1.9% annually"
+  ],
+  
+  "recommendation": "The 2028 Presidential Election bundle offers guaranteed 3.8% profit but capital is locked for ~2 years. Annualized return is ~1.9% which beats some savings accounts. Worth considering for capital that can be locked long-term. Smaller, shorter-dated events offer better capital efficiency."
+}

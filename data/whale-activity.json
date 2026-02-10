@@ -1,0 +1,65 @@
+{
+  "scan_time": "2026-02-03T20:05:00-08:00",
+  "lookback_hours": 48,
+  "min_trade_size": 1000,
+  
+  "whale_summaries": {
+    "Domer": {
+      "current_value": 722259,
+      "unrealized_pnl": 89633,
+      "position_count": 100,
+      "biggest_position": "Trump nominates Kevin Warsh ($384K, +$206K profit)",
+      "strategy_observed": "High Probability Bonds - buying NO at 99%+ on Cabinet departure questions",
+      "recent_theme": "Trump Cabinet stability, Iran conflict hedging"
+    },
+    "Flipadelphia": {
+      "current_value": 785235,
+      "unrealized_pnl": 55443,
+      "position_count": 35,
+      "biggest_position": "Khamenei out as Supreme Leader ($171K NO)",
+      "strategy_observed": "Mixed - Geopolitical NO bets + Sports betting (NBA, NHL, college)",
+      "recent_theme": "Iran NO plays, active sports trading"
+    },
+    "Verrissimus": {
+      "current_value": 0,
+      "unrealized_pnl": -4119476,
+      "position_count": 100,
+      "note": "Mostly resolved/expired positions. Large historical losses on Fed rate bets.",
+      "recent_theme": "High probability bets (Mexico cartel op)"
+    },
+    "sigh": {
+      "current_value": 126,
+      "unrealized_pnl": -635,
+      "position_count": 7,
+      "note": "Very low activity. Most positions closed."
+    }
+  },
+  
+  "strategy_insights": [
+    {
+      "strategy": "High Probability Bonds",
+      "used_by": ["Domer", "Verrissimus"],
+      "example": "Buy NO at $0.99 on 'Will X be first to leave Cabinet' - pays $1.00 when resolved",
+      "annualized_return": "~50-100% if turnover is fast enough",
+      "risk": "Black swan - if the unlikely happens, lose entire position"
+    },
+    {
+      "strategy": "Geopolitical Hedging",
+      "used_by": ["Domer", "Flipadelphia"],
+      "example": "Buy NO on all Iran strike dates, collect when nothing happens",
+      "insight": "Both whales are betting AGAINST US-Iran conflict"
+    },
+    {
+      "strategy": "Sports Betting",
+      "used_by": ["Flipadelphia"],
+      "example": "NBA spreads, O/U totals, NHL",
+      "note": "Flipadelphia diversifying into sports despite politics specialty"
+    }
+  ],
+  
+  "actionable_signals": [
+    "Domer's Cabinet stability plays suggest insider confidence in Trump admin stability",
+    "Both major whales betting NO on Iran strikes - consensus view is no near-term conflict",
+    "High probability bond strategy is being actively used with 95-99% positions"
+  ]
+}

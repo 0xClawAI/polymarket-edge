@@ -1,0 +1,82 @@
+{
+  "name": "Domer",
+  "wallet": "0x9d84ce0306f8551e02efef1680475fc0f1dc1344",
+  "twitter": "@Domahhhh",
+  "status": "active",
+  "tradingSince": "2007 (poker), Polymarket since 2020",
+  "currentValue": "$722,000",
+  "estimatedProfit": "$1M+",
+  "totalVolume": "$300M (largest by volume)",
+  
+  "profile": {
+    "background": "Professional bettor since 2007, started in poker. Transitioned to prediction markets. Number one trader by volume on Polymarket. Has been interviewed on ChinaTalk podcast about prediction market strategies.",
+    "expertise": ["politics", "liquidity-provision", "international-elections", "papal-conclaves"],
+    "degenLevel": "Mid",
+    "style": "Mixed - Combines LP with prediction"
+  },
+  
+  "strategyAnalysis": {
+    "primaryStrategy": "Hybrid LP + Prediction",
+    "description": "Combines liquidity provision (earning spreads) with actual predictive ability. Does NOT rely on single strategies but adapts to opportunity.",
+    
+    "entryTiming": {
+      "pattern": "Research-first, waits for conviction",
+      "speed": "Moderate - not a speed trader",
+      "trigger": "Deep research completion, news catalysts",
+      "notes": "On papal conclave: 'Success comes down to whether you can research faster, better, and more accurately than your competitors'"
+    },
+    
+    "exitTiming": {
+      "pattern": "Holds to resolution when confident",
+      "prematureExit": "Rare - strong conviction",
+      "notes": "Willing to ride positions through volatility"
+    },
+    
+    "positionSizing": {
+      "typical": "Unknown exact %, but takes large positions when confident",
+      "maximum": "Significant - described as a 'whale'",
+      "riskManagement": "Diversified across markets, uses LP income as base"
+    },
+    
+    "marketSelection": {
+      "preferred": [
+        "US presidential elections",
+        "International elections",
+        "Papal conclaves",
+        "High-profile political events"
+      ],
+      "avoided": "Pure speed/mention markets",
+      "criteria": "Research-able events where information advantage is buildable"
+    }
+  },
+  
+  "keyInsights": [
+    "Being a professional requires being 'a curious person who's eager to learn'",
+    "Success = researching 'faster, better, and more accurately' than competitors",
+    "Local knowledge advantage is overrated - proximity can create bias",
+    "Markets are 'punditry with skin in the game' - rewards accuracy, punishes mistakes",
+    "Liquidity matters - focus on liquid markets for policymakers"
+  ],
+  
+  "notableTrades": [
+    {
+      "market": "Kamala Harris as Dem nominee 2024",
+      "result": "Major win",
+      "notes": "Best documented bet"
+    },
+    {
+      "market": "Pope conclave",
+      "result": "Win",
+      "notes": "Wrote detailed thread explaining research process"
+    }
+  ],
+  
+  "lessonsForUs": [
+    "LP income can fund prediction positions - reduces risk",
+    "Research depth > speed for political markets",
+    "International elections have less local competition than expected",
+    "Bias-free analysis (no rooting interest) is an edge"
+  ],
+  
+  "lastUpdated": "2026-02-03"
+}
